@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="t d">
+<title id="t">One brief, two delivery sizes.</title><desc id="d">A Markdown brief becomes an archived master and two PNG exports, a wide cover and square trail illustration.</desc>
+<style>
+.flow{stroke-dasharray:8 34;animation:trace 1.9s linear infinite}
+.beat{animation:beat 2.8s ease-in-out infinite}
+.late{animation:beat 2.8s 1.4s ease-in-out infinite}
+.scan{animation:scan 7s ease-in-out infinite}
+@keyframes trace{to{stroke-dashoffset:-42}}
+@keyframes beat{0%,100%{opacity:1}50%{opacity:.28}}
+@keyframes scan{0%,10%{transform:translateX(0)}90%,100%{transform:translateX(684px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.scan{opacity:0}}
+</style>
+<defs><pattern id="grid" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#31425b"/></pattern></defs>
+<rect x="1" y="1" width="958" height="358" rx="22" fill="#0d1420" stroke="#314256"/>
+<rect x="1" y="1" width="958" height="358" rx="22" fill="url(#grid)" stroke="none"/>
+<circle cx="46" cy="38" r="6" fill="#ffc083" class="beat"/>
+<text x="62" y="44" font-family="monospace" font-size="17" font-weight="600" fill="#ffc083" text-anchor="start">COASTAL GUIDE · EXAMPLE</text>
+<text x="39" y="89" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700" fill="#f4f7ff" text-anchor="start">One brief, two delivery sizes.</text>
+<rect x="40" y="146" width="227" height="138" rx="14" fill="#162233" stroke="#314256"/>
+<text x="60" y="180" font-family="monospace" font-size="17" font-weight="600" fill="#ffc083" text-anchor="start">01  BRIEF</text>
+<text x="60" y="223" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" fill="#f4f7ff" text-anchor="start">coast.md</text>
+<text x="60" y="257" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="500" fill="#aabbd1" text-anchor="start">2 image slots</text>
+<path d="M267 215H328 M552 215H610" fill="none" stroke="#314256" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" class=""/>
+<path d="M267 215H328 M552 215H610" fill="none" stroke="#ffc083" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" class="flow"/>
+<rect x="328" y="146" width="224" height="138" rx="14" fill="#162233" stroke="#314256"/>
+<rect x="365" y="177" width="50" height="39" rx="4" fill="#385162" stroke="#0d1420"/>
+<rect x="372" y="170" width="50" height="39" rx="4" fill="#3b787d" stroke="#0d1420"/>
+<rect x="379" y="163" width="50" height="39" rx="4" fill="#83dbcc" stroke="#0d1420"/>
+<text x="349" y="242" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#f4f7ff" text-anchor="start">Keep originals</text>
+<text x="349" y="268" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="500" fill="#aabbd1" text-anchor="start">PNG archive</text>
+<rect x="610" y="154" width="178" height="104" rx="7" fill="#f8ce9b" stroke="none"/>
+<circle cx="727.48" cy="182" r="14" fill="#fff1c4" class=""/>
+<path d="M610 210h178v48h-178Z" fill="#40878a"/><path d="M610 189l85.44 21 -14 20 56.96 28H610Z" fill="#bd7358"/>
+<text x="699.0" y="288" font-family="monospace" font-size="17" font-weight="500" fill="#aabbd1" text-anchor="middle">1440 × 810</text>
+<rect x="811" y="154" width="107" height="104" rx="7" fill="#f8ce9b" stroke="none"/>
+<circle cx="881.62" cy="182" r="14" fill="#fff1c4" class=""/>
+<path d="M811 210h107v48h-107Z" fill="#40878a"/><path d="M811 189l51.36 21 -14 20 34.24 28H811Z" fill="#bd7358"/>
+<text x="864.5" y="288" font-family="monospace" font-size="17" font-weight="500" fill="#aabbd1" text-anchor="middle">480 × 480</text>
+</svg>
